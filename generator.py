@@ -1,11 +1,10 @@
 from random import *
 from math import *
 
-def coordinate(self, n):
-    fl = self
-    if n == 0: return Circle(fl)
-    if n == 1: return Rectangle(fl)
-    if n == 2: return Triangle(fl)
+def coordinate(n):
+    if n == 0: return Circle([[0, 0], 0])
+    if n == 1: return Rectangle([[0, 0], [0, 0]])
+    if n == 2: return Triangle([[0, 0], [0, 0], [0, 0]])
 
 def Circle(fl):
     x = randrange(-10, 10)

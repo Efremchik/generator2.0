@@ -2,6 +2,7 @@ from generator import coordinate
 from time import *
 from random import *
 import pickle
+import struct
 
 colour_all = ["красный", "оранжевый", "желтый", "зеленый", "голубой", "синий", "фиолетовый"]
 obj_count = ["circle", "rectangle", "triangle"]
@@ -14,16 +15,15 @@ class Object:
         self.colour = colour_all[randrange(len(colour_all))]
         n = randrange(3)
         self.figure = list(obj.keys())[n]
-        coord_square = coordinate(obj[self.figure], n)
+        coord_square = coordinate(n)
         self.coordinates = coord_square[0]
         self.square = coord_square[1]
         self.perimeter = coord_square[2]
 
 count = [10, 100, 500, 2500]
-# def get_square(line):
-#     line = float(str(line.split(" | ")[2]).split(": ")[1])
-#     return line
 
+with open(f"/Users/konstantinefremov/Программирование/Архитектура вычислительных систем/Сортировка/time", "w") as file:
+    None
 for j in count:
     data = []
     for i in range(j):
@@ -45,7 +45,7 @@ for j in count:
     n = len(lines)
     for i in range(n - 1):
         for k in range(n - 1 - i):
-            if data[k]["square"] < data[k+1]["square"]:
+            if lines[k]["square"] < lines[k+1]["square"]:
                 lines[k], lines[k + 1] = lines[k + 1], lines[k]
     end = perf_counter()
     ms = (end - start) * 1000
@@ -54,12 +54,10 @@ for j in count:
          for i in range(len(lf)):
             file.write(str(lf[i]) + "\n")
     with open(f"/Users/konstantinefremov/Программирование/Архитектура вычислительных систем/Сортировка/output_{j}", "a+") as file:
-        file.write("\n")
         file.write("Сортированный: \n")
         for i in range(len(lines)):
             file.write(str(lines[i]) + "\n")
-        file.write("\n")
         file.write(f"Количество фигур: {j} \n")
-    with open(f"/Users/konstantinefremov/Программирование/Архитектура вычислительных систем/Сортировка/output_{j}", "a+") as file:
-        file.write(f"Время: {ms:.3f} мс") #время
-    print(f"Файл output_{j} отсортирован ({n} строк), Время: {ms:.3f} мс")
+    with open(f"/Users/konstantinefremov/Программирование/Архитектура вычислительных систем/Сортировка/time", "a+") as file:
+        file.write(f"Файл input_{j} отсортирован ({n} строк) за {ms:.3f} мс, Количество фигур: {j} \n") #время
+    print(f"Файл input_{j} отсортирован ({n} строк) за {ms:.3f} мс")
