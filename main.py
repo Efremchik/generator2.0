@@ -19,13 +19,12 @@ class Object:
         self.square = coord_square[1]
         self.perimeter = coord_square[2]
 
-count = [10, 100, 2500, 500]
-def get_square(line):
-    line = float(str(line.split(" | ")[2]).split(": ")[1])
-    return line
+count = [10, 100, 500, 2500]
+# def get_square(line):
+#     line = float(str(line.split(" | ")[2]).split(": ")[1])
+#     return line
 
 for j in count:
-    start = perf_counter()
     data = []
     for i in range(j):
         rex = Object(colour=0, figure=0, coordinates=0)
@@ -37,28 +36,30 @@ for j in count:
     with open(f"/Users/konstantinefremov/Программирование/Архитектура вычислительных систем/Сортировка/input_{j}", "wb+") as file:
         pickle.dump(data, file)
 
-    # with open(f"/Users/konstantinefremov/Программирование/Архитектура вычислительных систем/Сортировка/input_{j}", "r") as file:
-    #     lines = file.readlines()
-    # with open(f"/Users/konstantinefremov/Программирование/Архитектура вычислительных систем/Сортировка/input_{j}", "r") as file:
-    #     lf = file.readlines()
-    #
-    # n = len(lines)
-    # for i in range(n - 1):
-    #     for k in range(n - 1 - i):
-    #         if get_square(lines[k]) < get_square(lines[k + 1]):
-    #             lines[k], lines[k + 1] = lines[k + 1], lines[k]
-    #
-    # with open(f"/Users/konstantinefremov/Программирование/Архитектура вычислительных систем/Сортировка/output_{j}", "w+") as file:
-    #      file.write("Не сортированный: \n")
-    #      file.writelines(lf)
-    # with open(f"/Users/konstantinefremov/Программирование/Архитектура вычислительных систем/Сортировка/output_{j}", "a+") as file:
-    #     file.write("\n")
-    #     file.write("Сортированный: \n")
-    #     file.writelines(lines)
-    #     file.write("\n")
-    #     file.write(f"Количество фигур: {j} \n")
-    # end = perf_counter()
-    # with open(f"/Users/konstantinefremov/Программирование/Архитектура вычислительных систем/Сортировка/output_{j}", "a+") as file:
-    #     ms = (end - start) * 1000
-    #     file.write(f"Время: {ms:.3f} мс")
-    # print(f"Файл output_{j} отсортирован ({n} строк)")
+    with open(f"input_{j}", "rb") as file:
+        lines = pickle.load(file) #[{'name': 'circle', 'coordinates': [[9, -8], 1], 'square': 28.274333882308138, 'perimeter': 18.84955592153876, 'colour': 'красный'}, ...]
+    with open(f"input_{j}", "rb") as file:
+        lf = pickle.load(file)
+
+    start = perf_counter()
+    n = len(lines)
+    for i in range(n - 1):
+        for k in range(n - 1 - i):
+            if data[k]["square"] < data[k+1]["square"]:
+                lines[k], lines[k + 1] = lines[k + 1], lines[k]
+    end = perf_counter()
+    ms = (end - start) * 1000
+    with open(f"/Users/konstantinefremov/Программирование/Архитектура вычислительных систем/Сортировка/output_{j}", "w+") as file:
+         file.write("Не сортированный: \n")
+         for i in range(len(lf)):
+            file.write(str(lf[i]) + "\n")
+    with open(f"/Users/konstantinefremov/Программирование/Архитектура вычислительных систем/Сортировка/output_{j}", "a+") as file:
+        file.write("\n")
+        file.write("Сортированный: \n")
+        for i in range(len(lines)):
+            file.write(str(lines[i]) + "\n")
+        file.write("\n")
+        file.write(f"Количество фигур: {j} \n")
+    with open(f"/Users/konstantinefremov/Программирование/Архитектура вычислительных систем/Сортировка/output_{j}", "a+") as file:
+        file.write(f"Время: {ms:.3f} мс") #время
+    print(f"Файл output_{j} отсортирован ({n} строк), Время: {ms:.3f} мс")
