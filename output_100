@@ -1,203 +1,203 @@
 Не сортированный: 
-{'name': 'triangle', 'coordinates': [[-10, 2], [6, 9], [5, 6]], 'square': 20.5, 'perimeter': 36.15070155300138, 'colour': 'голубой'}
-{'name': 'triangle', 'coordinates': [[4, 0], [-6, 6], [-7, -9]], 'square': 78.0, 'perimeter': 40.907870571615405, 'colour': 'оранжевый'}
-{'name': 'rectangle', 'coordinates': [[1, -9], [-6, 9]], 'square': 126, 'perimeter': 126, 'colour': 'синий'}
-{'name': 'circle', 'coordinates': [[3, 5], 5], 'square': 78.53981633974483, 'perimeter': 31.41592653589793, 'colour': 'синий'}
-{'name': 'circle', 'coordinates': [[-8, 5], 4], 'square': 50.26548245743669, 'perimeter': 25.132741228718345, 'colour': 'голубой'}
-{'name': 'triangle', 'coordinates': [[-6, 0], [-10, 7], [-2, 7]], 'square': 28.0, 'perimeter': 24.1245154965971, 'colour': 'синий'}
-{'name': 'triangle', 'coordinates': [[-5, -5], [-9, -4], [-4, 3]], 'square': 16.5, 'perimeter': 20.787688640958837, 'colour': 'голубой'}
-{'name': 'circle', 'coordinates': [[6, 3], 3], 'square': 28.274333882308138, 'perimeter': 18.84955592153876, 'colour': 'синий'}
-{'name': 'rectangle', 'coordinates': [[-1, 7], [-5, 6]], 'square': 4, 'perimeter': 4, 'colour': 'синий'}
-{'name': 'triangle', 'coordinates': [[8, -8], [-9, -2], [6, -7]], 'square': 2.5, 'perimeter': 36.07521265566163, 'colour': 'зеленый'}
-{'name': 'circle', 'coordinates': [[-10, -5], 3], 'square': 28.274333882308138, 'perimeter': 18.84955592153876, 'colour': 'зеленый'}
-{'name': 'triangle', 'coordinates': [[8, -10], [6, -6], [-10, -5]], 'square': 31.0, 'perimeter': 39.184897189150384, 'colour': 'голубой'}
-{'name': 'rectangle', 'coordinates': [[6, 5], [1, 0]], 'square': 25, 'perimeter': 25, 'colour': 'оранжевый'}
-{'name': 'circle', 'coordinates': [[2, 6], 4], 'square': 50.26548245743669, 'perimeter': 25.132741228718345, 'colour': 'красный'}
-{'name': 'rectangle', 'coordinates': [[6, 2], [7, -10]], 'square': 12, 'perimeter': 12, 'colour': 'синий'}
-{'name': 'triangle', 'coordinates': [[-1, -2], [4, 4], [3, -7]], 'square': 24.5, 'perimeter': 25.258734930526764, 'colour': 'желтый'}
-{'name': 'circle', 'coordinates': [[4, -10], 3], 'square': 28.274333882308138, 'perimeter': 18.84955592153876, 'colour': 'желтый'}
-{'name': 'rectangle', 'coordinates': [[1, 4], [-9, -2]], 'square': 60, 'perimeter': 60, 'colour': 'оранжевый'}
-{'name': 'triangle', 'coordinates': [[0, -7], [-10, -7], [-3, -6]], 'square': 5.0, 'perimeter': 20.233345472033854, 'colour': 'оранжевый'}
-{'name': 'circle', 'coordinates': [[-8, 7], 4], 'square': 50.26548245743669, 'perimeter': 25.132741228718345, 'colour': 'желтый'}
-{'name': 'circle', 'coordinates': [[7, 6], 5], 'square': 78.53981633974483, 'perimeter': 31.41592653589793, 'colour': 'синий'}
-{'name': 'triangle', 'coordinates': [[5, 1], [-9, 5], [4, 9]], 'square': 54.0, 'perimeter': 36.22394803559503, 'colour': 'фиолетовый'}
-{'name': 'circle', 'coordinates': [[5, 7], 2], 'square': 12.566370614359172, 'perimeter': 12.566370614359172, 'colour': 'фиолетовый'}
-{'name': 'circle', 'coordinates': [[-4, 2], 1], 'square': 3.141592653589793, 'perimeter': 6.283185307179586, 'colour': 'зеленый'}
-{'name': 'triangle', 'coordinates': [[5, 3], [-5, -4], [2, 4]], 'square': 15.5, 'perimeter': 25.99897908863673, 'colour': 'желтый'}
-{'name': 'rectangle', 'coordinates': [[5, 1], [3, 5]], 'square': 8, 'perimeter': 8, 'colour': 'желтый'}
-{'name': 'triangle', 'coordinates': [[-5, -9], [-2, 5], [-8, -8]], 'square': 22.5, 'perimeter': 31.797919786721085, 'colour': 'голубой'}
-{'name': 'triangle', 'coordinates': [[8, -8], [9, 2], [9, -4]], 'square': 3.0, 'perimeter': 20.17298124673855, 'colour': 'красный'}
-{'name': 'circle', 'coordinates': [[5, 2], 1], 'square': 3.141592653589793, 'perimeter': 6.283185307179586, 'colour': 'желтый'}
-{'name': 'triangle', 'coordinates': [[-10, -2], [1, -2], [-1, -4]], 'square': 11.0, 'perimeter': 23.047971582039075, 'colour': 'фиолетовый'}
-{'name': 'triangle', 'coordinates': [[-8, 1], [8, -4], [2, -3]], 'square': 7.0, 'perimeter': 33.61614675880744, 'colour': 'голубой'}
-{'name': 'triangle', 'coordinates': [[1, -4], [-6, -7], [2, -3]], 'square': 2.0, 'perimeter': 17.974258578236164, 'colour': 'фиолетовый'}
-{'name': 'circle', 'coordinates': [[-7, -6], 4], 'square': 50.26548245743669, 'perimeter': 25.132741228718345, 'colour': 'синий'}
-{'name': 'triangle', 'coordinates': [[-10, 3], [9, 3], [-7, 4]], 'square': 9.5, 'perimeter': 38.19349720204978, 'colour': 'желтый'}
-{'name': 'rectangle', 'coordinates': [[3, -5], [-9, 6]], 'square': 132, 'perimeter': 132, 'colour': 'зеленый'}
-{'name': 'rectangle', 'coordinates': [[-2, -1], [9, -6]], 'square': 55, 'perimeter': 55, 'colour': 'голубой'}
-{'name': 'triangle', 'coordinates': [[-4, -10], [-4, -9], [-8, -6]], 'square': 2.0, 'perimeter': 11.65685424949238, 'colour': 'оранжевый'}
-{'name': 'circle', 'coordinates': [[-7, 5], 3], 'square': 28.274333882308138, 'perimeter': 18.84955592153876, 'colour': 'желтый'}
-{'name': 'circle', 'coordinates': [[-10, 3], 3], 'square': 28.274333882308138, 'perimeter': 18.84955592153876, 'colour': 'зеленый'}
-{'name': 'rectangle', 'coordinates': [[-7, 3], [6, -7]], 'square': 130, 'perimeter': 130, 'colour': 'синий'}
-{'name': 'triangle', 'coordinates': [[-8, -8], [-2, 6], [3, -8]], 'square': 77.0, 'perimeter': 41.097614959046325, 'colour': 'зеленый'}
-{'name': 'circle', 'coordinates': [[-10, 3], 2], 'square': 12.566370614359172, 'perimeter': 12.566370614359172, 'colour': 'фиолетовый'}
-{'name': 'circle', 'coordinates': [[-6, 1], 4], 'square': 50.26548245743669, 'perimeter': 25.132741228718345, 'colour': 'фиолетовый'}
-{'name': 'circle', 'coordinates': [[2, 7], 5], 'square': 78.53981633974483, 'perimeter': 31.41592653589793, 'colour': 'красный'}
-{'name': 'circle', 'coordinates': [[-7, 4], 5], 'square': 78.53981633974483, 'perimeter': 31.41592653589793, 'colour': 'красный'}
-{'name': 'rectangle', 'coordinates': [[6, 2], [-8, -3]], 'square': 70, 'perimeter': 70, 'colour': 'зеленый'}
-{'name': 'circle', 'coordinates': [[3, 7], 3], 'square': 28.274333882308138, 'perimeter': 18.84955592153876, 'colour': 'фиолетовый'}
-{'name': 'triangle', 'coordinates': [[-2, -6], [-3, 3], [5, -2]], 'square': 33.5, 'perimeter': 26.551624018492568, 'colour': 'оранжевый'}
-{'name': 'triangle', 'coordinates': [[7, -4], [-8, -5], [-9, -10]], 'square': 37.0, 'perimeter': 37.22032338260075, 'colour': 'синий'}
-{'name': 'circle', 'coordinates': [[-3, 3], 1], 'square': 3.141592653589793, 'perimeter': 6.283185307179586, 'colour': 'красный'}
-{'name': 'triangle', 'coordinates': [[-6, -6], [7, 5], [6, -6]], 'square': 66.0, 'perimeter': 40.07474738311366, 'colour': 'синий'}
-{'name': 'circle', 'coordinates': [[8, 2], 3], 'square': 28.274333882308138, 'perimeter': 18.84955592153876, 'colour': 'оранжевый'}
-{'name': 'rectangle', 'coordinates': [[-2, -1], [-6, -2]], 'square': 4, 'perimeter': 4, 'colour': 'желтый'}
-{'name': 'triangle', 'coordinates': [[-7, -9], [-4, 3], [-7, -10]], 'square': 1.5, 'perimeter': 26.710980940979315, 'colour': 'зеленый'}
-{'name': 'triangle', 'coordinates': [[-5, 6], [1, -8], [-5, -5]], 'square': 33.0, 'perimeter': 32.93975014422719, 'colour': 'синий'}
-{'name': 'triangle', 'coordinates': [[-4, 4], [1, -9], [-4, 7]], 'square': 7.5, 'perimeter': 33.69144289142433, 'colour': 'красный'}
-{'name': 'triangle', 'coordinates': [[5, 7], [2, 9], [6, -5]], 'square': 17.0, 'perimeter': 30.20736563281732, 'colour': 'желтый'}
-{'name': 'triangle', 'coordinates': [[-8, 8], [-3, 6], [-5, -3]], 'square': 24.5, 'perimeter': 26.006463515418773, 'colour': 'фиолетовый'}
-{'name': 'circle', 'coordinates': [[5, -4], 4], 'square': 50.26548245743669, 'perimeter': 25.132741228718345, 'colour': 'желтый'}
-{'name': 'rectangle', 'coordinates': [[-6, 7], [7, 4]], 'square': 39, 'perimeter': 39, 'colour': 'желтый'}
-{'name': 'circle', 'coordinates': [[-5, -1], 3], 'square': 28.274333882308138, 'perimeter': 18.84955592153876, 'colour': 'оранжевый'}
-{'name': 'circle', 'coordinates': [[-1, 4], 3], 'square': 28.274333882308138, 'perimeter': 18.84955592153876, 'colour': 'желтый'}
-{'name': 'rectangle', 'coordinates': [[-5, -1], [-7, 3]], 'square': 8, 'perimeter': 8, 'colour': 'оранжевый'}
-{'name': 'triangle', 'coordinates': [[6, -9], [2, 0], [-8, 5]], 'square': 35.0, 'perimeter': 40.82818756251838, 'colour': 'оранжевый'}
-{'name': 'rectangle', 'coordinates': [[0, -5], [-1, 0]], 'square': 5, 'perimeter': 5, 'colour': 'зеленый'}
-{'name': 'circle', 'coordinates': [[2, -7], 1], 'square': 3.141592653589793, 'perimeter': 6.283185307179586, 'colour': 'зеленый'}
-{'name': 'circle', 'coordinates': [[7, 1], 2], 'square': 12.566370614359172, 'perimeter': 12.566370614359172, 'colour': 'синий'}
-{'name': 'circle', 'coordinates': [[1, 2], 5], 'square': 78.53981633974483, 'perimeter': 31.41592653589793, 'colour': 'фиолетовый'}
-{'name': 'rectangle', 'coordinates': [[-7, -7], [9, -5]], 'square': 32, 'perimeter': 32, 'colour': 'желтый'}
-{'name': 'triangle', 'coordinates': [[3, 6], [-10, -9], [-5, -6]], 'square': 18.0, 'perimeter': 40.102590237980465, 'colour': 'зеленый'}
-{'name': 'triangle', 'coordinates': [[7, 5], [0, 3], [9, -7]], 'square': 44.0, 'perimeter': 32.899258996950664, 'colour': 'синий'}
-{'name': 'triangle', 'coordinates': [[-2, -6], [-4, 1], [9, 3]], 'square': 47.5, 'perimeter': 34.645726730798316, 'colour': 'зеленый'}
-{'name': 'rectangle', 'coordinates': [[-8, -8], [5, 9]], 'square': 221, 'perimeter': 221, 'colour': 'желтый'}
-{'name': 'triangle', 'coordinates': [[-10, 8], [7, 7], [5, 3]], 'square': 35.0, 'perimeter': 37.31291062176788, 'colour': 'оранжевый'}
-{'name': 'triangle', 'coordinates': [[-2, -8], [3, -2], [7, -2]], 'square': 12.0, 'perimeter': 22.626903502298624, 'colour': 'оранжевый'}
-{'name': 'triangle', 'coordinates': [[1, -3], [-6, 3], [1, -2]], 'square': 3.5, 'perimeter': 18.821869724335514, 'colour': 'голубой'}
-{'name': 'rectangle', 'coordinates': [[5, 4], [-4, 3]], 'square': 9, 'perimeter': 9, 'colour': 'синий'}
-{'name': 'triangle', 'coordinates': [[-4, -7], [3, -5], [6, 2]], 'square': 21.5, 'perimeter': 28.349507042218136, 'colour': 'зеленый'}
-{'name': 'triangle', 'coordinates': [[-1, -4], [0, -4], [-9, 0]], 'square': 2.0, 'perimeter': 19.793129711795263, 'colour': 'красный'}
-{'name': 'rectangle', 'coordinates': [[1, 1], [9, -6]], 'square': 56, 'perimeter': 56, 'colour': 'фиолетовый'}
-{'name': 'circle', 'coordinates': [[3, 4], 2], 'square': 12.566370614359172, 'perimeter': 12.566370614359172, 'colour': 'голубой'}
-{'name': 'triangle', 'coordinates': [[-6, -3], [5, 3], [6, 8]], 'square': 24.5, 'perimeter': 33.90780419583416, 'colour': 'желтый'}
-{'name': 'rectangle', 'coordinates': [[3, -3], [2, 4]], 'square': 7, 'perimeter': 7, 'colour': 'желтый'}
-{'name': 'rectangle', 'coordinates': [[-3, 5], [7, 2]], 'square': 30, 'perimeter': 30, 'colour': 'красный'}
-{'name': 'rectangle', 'coordinates': [[-5, 3], [7, -10]], 'square': 156, 'perimeter': 156, 'colour': 'желтый'}
-{'name': 'triangle', 'coordinates': [[-10, -2], [5, 9], [-10, -8]], 'square': 45.0, 'perimeter': 47.272643335247544, 'colour': 'оранжевый'}
-{'name': 'rectangle', 'coordinates': [[8, 7], [4, -5]], 'square': 48, 'perimeter': 48, 'colour': 'красный'}
-{'name': 'rectangle', 'coordinates': [[-8, 4], [-7, -6]], 'square': 10, 'perimeter': 10, 'colour': 'оранжевый'}
-{'name': 'triangle', 'coordinates': [[-6, 3], [-6, -7], [-1, 6]], 'square': 25.0, 'perimeter': 29.759340172029418, 'colour': 'фиолетовый'}
-{'name': 'triangle', 'coordinates': [[-3, 3], [-3, -9], [0, -4]], 'square': 18.0, 'perimeter': 25.446725000709208, 'colour': 'голубой'}
-{'name': 'triangle', 'coordinates': [[-9, 9], [3, -9], [-4, -1]], 'square': 15.0, 'perimeter': 43.44379335301754, 'colour': 'голубой'}
-{'name': 'circle', 'coordinates': [[4, -5], 3], 'square': 28.274333882308138, 'perimeter': 18.84955592153876, 'colour': 'красный'}
-{'name': 'circle', 'coordinates': [[-5, -7], 1], 'square': 3.141592653589793, 'perimeter': 6.283185307179586, 'colour': 'синий'}
-{'name': 'rectangle', 'coordinates': [[-4, 9], [-4, -5]], 'square': 0, 'perimeter': 0, 'colour': 'голубой'}
-{'name': 'circle', 'coordinates': [[-9, 7], 1], 'square': 3.141592653589793, 'perimeter': 6.283185307179586, 'colour': 'оранжевый'}
-{'name': 'circle', 'coordinates': [[-8, -9], 4], 'square': 50.26548245743669, 'perimeter': 25.132741228718345, 'colour': 'красный'}
-{'name': 'triangle', 'coordinates': [[-1, 1], [0, 3], [5, 3]], 'square': 5.0, 'perimeter': 13.56062329783655, 'colour': 'оранжевый'}
-{'name': 'rectangle', 'coordinates': [[2, -5], [7, -9]], 'square': 20, 'perimeter': 20, 'colour': 'зеленый'}
-{'name': 'circle', 'coordinates': [[8, 1], 2], 'square': 12.566370614359172, 'perimeter': 12.566370614359172, 'colour': 'синий'}
-{'name': 'triangle', 'coordinates': [[-3, -6], [2, -10], [-2, -1]], 'square': 14.5, 'perimeter': 21.351001552821735, 'colour': 'синий'}
+{'name': 'rectangle', 'type': 1, 'coordinates': [[9, 2], [1, 8]], 'square': 48, 'perimeter': 48, 'colour': 'зеленый'}
+{'name': 'circle', 'type': 0, 'coordinates': [[-10, -2], 1], 'square': 3.142, 'perimeter': 6.283, 'colour': 'зеленый'}
+{'name': 'rectangle', 'type': 1, 'coordinates': [[1, 6], [-10, -5]], 'square': 121, 'perimeter': 121, 'colour': 'фиолетовый'}
+{'name': 'rectangle', 'type': 1, 'coordinates': [[2, -2], [4, -7]], 'square': 10, 'perimeter': 10, 'colour': 'оранжевый'}
+{'name': 'rectangle', 'type': 1, 'coordinates': [[-5, 8], [-1, -1]], 'square': 36, 'perimeter': 36, 'colour': 'зеленый'}
+{'name': 'circle', 'type': 0, 'coordinates': [[0, 6], 1], 'square': 3.142, 'perimeter': 6.283, 'colour': 'зеленый'}
+{'name': 'triangle', 'type': 2, 'coordinates': [[-10, 9], [7, -3], [5, 9]], 'square': 90.0, 'perimeter': 47.974, 'colour': 'синий'}
+{'name': 'rectangle', 'type': 1, 'coordinates': [[8, -3], [6, -4]], 'square': 2, 'perimeter': 2, 'colour': 'зеленый'}
+{'name': 'rectangle', 'type': 1, 'coordinates': [[0, -6], [8, -3]], 'square': 24, 'perimeter': 24, 'colour': 'голубой'}
+{'name': 'rectangle', 'type': 1, 'coordinates': [[3, -5], [0, 7]], 'square': 36, 'perimeter': 36, 'colour': 'желтый'}
+{'name': 'triangle', 'type': 2, 'coordinates': [[5, 8], [-10, 0], [-3, 4]], 'square': 2.0, 'perimeter': 34.007, 'colour': 'красный'}
+{'name': 'rectangle', 'type': 1, 'coordinates': [[3, 5], [-8, -7]], 'square': 132, 'perimeter': 132, 'colour': 'оранжевый'}
+{'name': 'triangle', 'type': 2, 'coordinates': [[8, 9], [-10, 7], [-4, -5]], 'square': 114.0, 'perimeter': 49.966, 'colour': 'желтый'}
+{'name': 'triangle', 'type': 2, 'coordinates': [[-7, -10], [7, -1], [3, -5]], 'square': 10.0, 'perimeter': 33.481, 'colour': 'желтый'}
+{'name': 'triangle', 'type': 2, 'coordinates': [[3, 6], [-7, 7], [-5, 5]], 'square': 9.0, 'perimeter': 20.941, 'colour': 'синий'}
+{'name': 'rectangle', 'type': 1, 'coordinates': [[1, 5], [8, -6]], 'square': 77, 'perimeter': 77, 'colour': 'зеленый'}
+{'name': 'circle', 'type': 0, 'coordinates': [[-10, 3], 3], 'square': 28.274, 'perimeter': 18.85, 'colour': 'синий'}
+{'name': 'rectangle', 'type': 1, 'coordinates': [[7, 3], [7, 3]], 'square': 0, 'perimeter': 0, 'colour': 'желтый'}
+{'name': 'triangle', 'type': 2, 'coordinates': [[7, 4], [1, -4], [9, 6]], 'square': 2.0, 'perimeter': 25.635, 'colour': 'синий'}
+{'name': 'circle', 'type': 0, 'coordinates': [[-6, -5], 2], 'square': 12.566, 'perimeter': 12.566, 'colour': 'голубой'}
+{'name': 'circle', 'type': 0, 'coordinates': [[1, -6], 2], 'square': 12.566, 'perimeter': 12.566, 'colour': 'фиолетовый'}
+{'name': 'circle', 'type': 0, 'coordinates': [[-3, -5], 1], 'square': 3.142, 'perimeter': 6.283, 'colour': 'желтый'}
+{'name': 'rectangle', 'type': 1, 'coordinates': [[1, -6], [5, -4]], 'square': 8, 'perimeter': 8, 'colour': 'зеленый'}
+{'name': 'circle', 'type': 0, 'coordinates': [[0, -5], 4], 'square': 50.265, 'perimeter': 25.133, 'colour': 'желтый'}
+{'name': 'rectangle', 'type': 1, 'coordinates': [[1, 5], [8, -2]], 'square': 49, 'perimeter': 49, 'colour': 'зеленый'}
+{'name': 'circle', 'type': 0, 'coordinates': [[5, 7], 4], 'square': 50.265, 'perimeter': 25.133, 'colour': 'красный'}
+{'name': 'circle', 'type': 0, 'coordinates': [[-7, 8], 5], 'square': 78.54, 'perimeter': 31.416, 'colour': 'зеленый'}
+{'name': 'rectangle', 'type': 1, 'coordinates': [[7, 2], [1, 6]], 'square': 24, 'perimeter': 24, 'colour': 'красный'}
+{'name': 'triangle', 'type': 2, 'coordinates': [[4, -10], [-4, -1], [1, -4]], 'square': 10.5, 'perimeter': 24.581, 'colour': 'фиолетовый'}
+{'name': 'rectangle', 'type': 1, 'coordinates': [[-10, -7], [-10, -4]], 'square': 0, 'perimeter': 0, 'colour': 'фиолетовый'}
+{'name': 'triangle', 'type': 2, 'coordinates': [[-1, 0], [7, -9], [7, -4]], 'square': 20.0, 'perimeter': 25.986, 'colour': 'фиолетовый'}
+{'name': 'circle', 'type': 0, 'coordinates': [[4, 4], 5], 'square': 78.54, 'perimeter': 31.416, 'colour': 'голубой'}
+{'name': 'circle', 'type': 0, 'coordinates': [[-10, 5], 4], 'square': 50.265, 'perimeter': 25.133, 'colour': 'фиолетовый'}
+{'name': 'triangle', 'type': 2, 'coordinates': [[-6, -10], [6, -6], [-3, 5]], 'square': 84.0, 'perimeter': 42.159, 'colour': 'красный'}
+{'name': 'triangle', 'type': 2, 'coordinates': [[9, -4], [-6, -9], [-2, 6]], 'square': 102.5, 'perimeter': 46.202, 'colour': 'синий'}
+{'name': 'rectangle', 'type': 1, 'coordinates': [[-10, 6], [5, 5]], 'square': 15, 'perimeter': 15, 'colour': 'фиолетовый'}
+{'name': 'circle', 'type': 0, 'coordinates': [[5, 0], 4], 'square': 50.265, 'perimeter': 25.133, 'colour': 'зеленый'}
+{'name': 'circle', 'type': 0, 'coordinates': [[-6, -2], 3], 'square': 28.274, 'perimeter': 18.85, 'colour': 'красный'}
+{'name': 'triangle', 'type': 2, 'coordinates': [[-1, -6], [4, -3], [-9, 9]], 'square': 49.5, 'perimeter': 40.523, 'colour': 'оранжевый'}
+{'name': 'rectangle', 'type': 1, 'coordinates': [[6, 5], [-3, -9]], 'square': 126, 'perimeter': 126, 'colour': 'голубой'}
+{'name': 'rectangle', 'type': 1, 'coordinates': [[-6, -9], [-5, -5]], 'square': 4, 'perimeter': 4, 'colour': 'зеленый'}
+{'name': 'rectangle', 'type': 1, 'coordinates': [[7, -4], [-3, 6]], 'square': 100, 'perimeter': 100, 'colour': 'красный'}
+{'name': 'circle', 'type': 0, 'coordinates': [[6, -1], 3], 'square': 28.274, 'perimeter': 18.85, 'colour': 'красный'}
+{'name': 'triangle', 'type': 2, 'coordinates': [[-1, -8], [9, 2], [0, 2]], 'square': 45.0, 'perimeter': 33.192, 'colour': 'красный'}
+{'name': 'triangle', 'type': 2, 'coordinates': [[7, -10], [0, 8], [-5, 7]], 'square': 48.5, 'perimeter': 45.221, 'colour': 'синий'}
+{'name': 'rectangle', 'type': 1, 'coordinates': [[-6, 3], [9, -10]], 'square': 195, 'perimeter': 195, 'colour': 'голубой'}
+{'name': 'triangle', 'type': 2, 'coordinates': [[5, -10], [9, -8], [-5, 8]], 'square': 46.0, 'perimeter': 46.324, 'colour': 'оранжевый'}
+{'name': 'triangle', 'type': 2, 'coordinates': [[-7, 9], [-2, -1], [-10, -1]], 'square': 40.0, 'perimeter': 29.621, 'colour': 'желтый'}
+{'name': 'triangle', 'type': 2, 'coordinates': [[2, -1], [1, 6], [9, 6]], 'square': 28.0, 'perimeter': 24.971, 'colour': 'желтый'}
+{'name': 'rectangle', 'type': 1, 'coordinates': [[-10, 6], [9, 8]], 'square': 38, 'perimeter': 38, 'colour': 'голубой'}
+{'name': 'rectangle', 'type': 1, 'coordinates': [[-6, -6], [-2, -9]], 'square': 12, 'perimeter': 12, 'colour': 'желтый'}
+{'name': 'rectangle', 'type': 1, 'coordinates': [[-1, 9], [1, -7]], 'square': 32, 'perimeter': 32, 'colour': 'голубой'}
+{'name': 'triangle', 'type': 2, 'coordinates': [[-1, 5], [-2, -5], [-5, 2]], 'square': 18.5, 'perimeter': 22.666, 'colour': 'голубой'}
+{'name': 'triangle', 'type': 2, 'coordinates': [[2, -5], [-4, 2], [7, 4]], 'square': 44.5, 'perimeter': 30.696, 'colour': 'оранжевый'}
+{'name': 'triangle', 'type': 2, 'coordinates': [[2, -6], [-9, -2], [-8, 5]], 'square': 40.5, 'perimeter': 33.642, 'colour': 'оранжевый'}
+{'name': 'triangle', 'type': 2, 'coordinates': [[-2, -4], [-1, -9], [-2, 6]], 'square': 5.0, 'perimeter': 30.132, 'colour': 'зеленый'}
+{'name': 'triangle', 'type': 2, 'coordinates': [[3, -5], [2, 7], [-10, 8]], 'square': 71.5, 'perimeter': 42.468, 'colour': 'оранжевый'}
+{'name': 'circle', 'type': 0, 'coordinates': [[8, -10], 4], 'square': 50.265, 'perimeter': 25.133, 'colour': 'желтый'}
+{'name': 'triangle', 'type': 2, 'coordinates': [[6, 5], [-7, 1], [5, 0]], 'square': 30.5, 'perimeter': 30.742, 'colour': 'синий'}
+{'name': 'circle', 'type': 0, 'coordinates': [[2, -4], 3], 'square': 28.274, 'perimeter': 18.85, 'colour': 'желтый'}
+{'name': 'triangle', 'type': 2, 'coordinates': [[4, -1], [-10, -9], [7, -10]], 'square': 75.0, 'perimeter': 42.641, 'colour': 'желтый'}
+{'name': 'circle', 'type': 0, 'coordinates': [[8, 8], 2], 'square': 12.566, 'perimeter': 12.566, 'colour': 'фиолетовый'}
+{'name': 'circle', 'type': 0, 'coordinates': [[5, -7], 3], 'square': 28.274, 'perimeter': 18.85, 'colour': 'синий'}
+{'name': 'rectangle', 'type': 1, 'coordinates': [[-1, -4], [0, -3]], 'square': 1, 'perimeter': 1, 'colour': 'оранжевый'}
+{'name': 'triangle', 'type': 2, 'coordinates': [[2, -5], [-7, -5], [7, -3]], 'square': 9.0, 'perimeter': 28.527, 'colour': 'красный'}
+{'name': 'circle', 'type': 0, 'coordinates': [[3, -8], 2], 'square': 12.566, 'perimeter': 12.566, 'colour': 'оранжевый'}
+{'name': 'triangle', 'type': 2, 'coordinates': [[-5, 1], [-6, 9], [8, 6]], 'square': 54.5, 'perimeter': 36.308, 'colour': 'оранжевый'}
+{'name': 'circle', 'type': 0, 'coordinates': [[2, 1], 2], 'square': 12.566, 'perimeter': 12.566, 'colour': 'синий'}
+{'name': 'circle', 'type': 0, 'coordinates': [[8, 1], 3], 'square': 28.274, 'perimeter': 18.85, 'colour': 'желтый'}
+{'name': 'triangle', 'type': 2, 'coordinates': [[-7, 9], [-4, 2], [7, 7]], 'square': 46.0, 'perimeter': 33.841, 'colour': 'фиолетовый'}
+{'name': 'triangle', 'type': 2, 'coordinates': [[6, -10], [-5, -8], [-6, -2]], 'square': 32.0, 'perimeter': 31.685, 'colour': 'желтый'}
+{'name': 'circle', 'type': 0, 'coordinates': [[3, 3], 3], 'square': 28.274, 'perimeter': 18.85, 'colour': 'красный'}
+{'name': 'rectangle', 'type': 1, 'coordinates': [[-1, 5], [9, -9]], 'square': 140, 'perimeter': 140, 'colour': 'синий'}
+{'name': 'circle', 'type': 0, 'coordinates': [[7, 0], 1], 'square': 3.142, 'perimeter': 6.283, 'colour': 'синий'}
+{'name': 'rectangle', 'type': 1, 'coordinates': [[-5, -7], [5, 7]], 'square': 140, 'perimeter': 140, 'colour': 'фиолетовый'}
+{'name': 'rectangle', 'type': 1, 'coordinates': [[-9, -8], [4, 8]], 'square': 208, 'perimeter': 208, 'colour': 'зеленый'}
+{'name': 'rectangle', 'type': 1, 'coordinates': [[-7, 4], [-9, 3]], 'square': 2, 'perimeter': 2, 'colour': 'зеленый'}
+{'name': 'rectangle', 'type': 1, 'coordinates': [[2, 0], [-1, 5]], 'square': 15, 'perimeter': 15, 'colour': 'фиолетовый'}
+{'name': 'rectangle', 'type': 1, 'coordinates': [[5, -10], [7, -4]], 'square': 12, 'perimeter': 12, 'colour': 'желтый'}
+{'name': 'rectangle', 'type': 1, 'coordinates': [[-10, -5], [-1, -5]], 'square': 0, 'perimeter': 0, 'colour': 'зеленый'}
+{'name': 'rectangle', 'type': 1, 'coordinates': [[3, 1], [-8, -9]], 'square': 110, 'perimeter': 110, 'colour': 'красный'}
+{'name': 'rectangle', 'type': 1, 'coordinates': [[-3, 1], [8, -4]], 'square': 55, 'perimeter': 55, 'colour': 'голубой'}
+{'name': 'triangle', 'type': 2, 'coordinates': [[-5, 4], [4, -10], [-8, -10]], 'square': 84.0, 'perimeter': 42.961, 'colour': 'фиолетовый'}
+{'name': 'circle', 'type': 0, 'coordinates': [[-8, -9], 3], 'square': 28.274, 'perimeter': 18.85, 'colour': 'голубой'}
+{'name': 'circle', 'type': 0, 'coordinates': [[6, -10], 2], 'square': 12.566, 'perimeter': 12.566, 'colour': 'оранжевый'}
+{'name': 'circle', 'type': 0, 'coordinates': [[0, -9], 3], 'square': 28.274, 'perimeter': 18.85, 'colour': 'желтый'}
+{'name': 'triangle', 'type': 2, 'coordinates': [[-8, -7], [-5, 4], [-3, -9]], 'square': 30.5, 'perimeter': 29.94, 'colour': 'фиолетовый'}
+{'name': 'triangle', 'type': 2, 'coordinates': [[2, 6], [9, -10], [-5, 6]], 'square': 56.0, 'perimeter': 45.725, 'colour': 'синий'}
+{'name': 'rectangle', 'type': 1, 'coordinates': [[-8, -4], [-3, -6]], 'square': 10, 'perimeter': 10, 'colour': 'синий'}
+{'name': 'circle', 'type': 0, 'coordinates': [[0, -7], 4], 'square': 50.265, 'perimeter': 25.133, 'colour': 'оранжевый'}
+{'name': 'rectangle', 'type': 1, 'coordinates': [[-8, 6], [-8, -7]], 'square': 0, 'perimeter': 0, 'colour': 'зеленый'}
+{'name': 'circle', 'type': 0, 'coordinates': [[4, -8], 5], 'square': 78.54, 'perimeter': 31.416, 'colour': 'желтый'}
+{'name': 'rectangle', 'type': 1, 'coordinates': [[-6, -4], [2, 6]], 'square': 80, 'perimeter': 80, 'colour': 'зеленый'}
+{'name': 'triangle', 'type': 2, 'coordinates': [[-9, -10], [5, -7], [-3, -8]], 'square': 5.0, 'perimeter': 28.705, 'colour': 'зеленый'}
+{'name': 'circle', 'type': 0, 'coordinates': [[-10, 5], 4], 'square': 50.265, 'perimeter': 25.133, 'colour': 'красный'}
+{'name': 'triangle', 'type': 2, 'coordinates': [[4, -1], [-7, 5], [7, -1]], 'square': 9.0, 'perimeter': 30.762, 'colour': 'оранжевый'}
+{'name': 'rectangle', 'type': 1, 'coordinates': [[5, -9], [2, 0]], 'square': 27, 'perimeter': 27, 'colour': 'голубой'}
+{'name': 'triangle', 'type': 2, 'coordinates': [[-3, 7], [-2, -9], [9, -6]], 'square': 89.5, 'perimeter': 45.125, 'colour': 'фиолетовый'}
+{'name': 'triangle', 'type': 2, 'coordinates': [[-9, -6], [-7, -6], [-5, -6]], 'square': 0.0, 'perimeter': 8.0, 'colour': 'зеленый'}
+{'name': 'triangle', 'type': 2, 'coordinates': [[1, 2], [-1, 3], [6, 6]], 'square': 6.5, 'perimeter': 16.255, 'colour': 'голубой'}
 Сортированный: 
-{'name': 'rectangle', 'coordinates': [[-8, -8], [5, 9]], 'square': 221, 'perimeter': 221, 'colour': 'желтый'}
-{'name': 'rectangle', 'coordinates': [[-5, 3], [7, -10]], 'square': 156, 'perimeter': 156, 'colour': 'желтый'}
-{'name': 'rectangle', 'coordinates': [[3, -5], [-9, 6]], 'square': 132, 'perimeter': 132, 'colour': 'зеленый'}
-{'name': 'rectangle', 'coordinates': [[-7, 3], [6, -7]], 'square': 130, 'perimeter': 130, 'colour': 'синий'}
-{'name': 'rectangle', 'coordinates': [[1, -9], [-6, 9]], 'square': 126, 'perimeter': 126, 'colour': 'синий'}
-{'name': 'circle', 'coordinates': [[3, 5], 5], 'square': 78.53981633974483, 'perimeter': 31.41592653589793, 'colour': 'синий'}
-{'name': 'circle', 'coordinates': [[7, 6], 5], 'square': 78.53981633974483, 'perimeter': 31.41592653589793, 'colour': 'синий'}
-{'name': 'circle', 'coordinates': [[2, 7], 5], 'square': 78.53981633974483, 'perimeter': 31.41592653589793, 'colour': 'красный'}
-{'name': 'circle', 'coordinates': [[-7, 4], 5], 'square': 78.53981633974483, 'perimeter': 31.41592653589793, 'colour': 'красный'}
-{'name': 'circle', 'coordinates': [[1, 2], 5], 'square': 78.53981633974483, 'perimeter': 31.41592653589793, 'colour': 'фиолетовый'}
-{'name': 'triangle', 'coordinates': [[4, 0], [-6, 6], [-7, -9]], 'square': 78.0, 'perimeter': 40.907870571615405, 'colour': 'оранжевый'}
-{'name': 'triangle', 'coordinates': [[-8, -8], [-2, 6], [3, -8]], 'square': 77.0, 'perimeter': 41.097614959046325, 'colour': 'зеленый'}
-{'name': 'rectangle', 'coordinates': [[6, 2], [-8, -3]], 'square': 70, 'perimeter': 70, 'colour': 'зеленый'}
-{'name': 'triangle', 'coordinates': [[-6, -6], [7, 5], [6, -6]], 'square': 66.0, 'perimeter': 40.07474738311366, 'colour': 'синий'}
-{'name': 'rectangle', 'coordinates': [[1, 4], [-9, -2]], 'square': 60, 'perimeter': 60, 'colour': 'оранжевый'}
-{'name': 'rectangle', 'coordinates': [[1, 1], [9, -6]], 'square': 56, 'perimeter': 56, 'colour': 'фиолетовый'}
-{'name': 'rectangle', 'coordinates': [[-2, -1], [9, -6]], 'square': 55, 'perimeter': 55, 'colour': 'голубой'}
-{'name': 'triangle', 'coordinates': [[5, 1], [-9, 5], [4, 9]], 'square': 54.0, 'perimeter': 36.22394803559503, 'colour': 'фиолетовый'}
-{'name': 'circle', 'coordinates': [[-8, 5], 4], 'square': 50.26548245743669, 'perimeter': 25.132741228718345, 'colour': 'голубой'}
-{'name': 'circle', 'coordinates': [[2, 6], 4], 'square': 50.26548245743669, 'perimeter': 25.132741228718345, 'colour': 'красный'}
-{'name': 'circle', 'coordinates': [[-8, 7], 4], 'square': 50.26548245743669, 'perimeter': 25.132741228718345, 'colour': 'желтый'}
-{'name': 'circle', 'coordinates': [[-7, -6], 4], 'square': 50.26548245743669, 'perimeter': 25.132741228718345, 'colour': 'синий'}
-{'name': 'circle', 'coordinates': [[-6, 1], 4], 'square': 50.26548245743669, 'perimeter': 25.132741228718345, 'colour': 'фиолетовый'}
-{'name': 'circle', 'coordinates': [[5, -4], 4], 'square': 50.26548245743669, 'perimeter': 25.132741228718345, 'colour': 'желтый'}
-{'name': 'circle', 'coordinates': [[-8, -9], 4], 'square': 50.26548245743669, 'perimeter': 25.132741228718345, 'colour': 'красный'}
-{'name': 'rectangle', 'coordinates': [[8, 7], [4, -5]], 'square': 48, 'perimeter': 48, 'colour': 'красный'}
-{'name': 'triangle', 'coordinates': [[-2, -6], [-4, 1], [9, 3]], 'square': 47.5, 'perimeter': 34.645726730798316, 'colour': 'зеленый'}
-{'name': 'triangle', 'coordinates': [[-10, -2], [5, 9], [-10, -8]], 'square': 45.0, 'perimeter': 47.272643335247544, 'colour': 'оранжевый'}
-{'name': 'triangle', 'coordinates': [[7, 5], [0, 3], [9, -7]], 'square': 44.0, 'perimeter': 32.899258996950664, 'colour': 'синий'}
-{'name': 'rectangle', 'coordinates': [[-6, 7], [7, 4]], 'square': 39, 'perimeter': 39, 'colour': 'желтый'}
-{'name': 'triangle', 'coordinates': [[7, -4], [-8, -5], [-9, -10]], 'square': 37.0, 'perimeter': 37.22032338260075, 'colour': 'синий'}
-{'name': 'triangle', 'coordinates': [[6, -9], [2, 0], [-8, 5]], 'square': 35.0, 'perimeter': 40.82818756251838, 'colour': 'оранжевый'}
-{'name': 'triangle', 'coordinates': [[-10, 8], [7, 7], [5, 3]], 'square': 35.0, 'perimeter': 37.31291062176788, 'colour': 'оранжевый'}
-{'name': 'triangle', 'coordinates': [[-2, -6], [-3, 3], [5, -2]], 'square': 33.5, 'perimeter': 26.551624018492568, 'colour': 'оранжевый'}
-{'name': 'triangle', 'coordinates': [[-5, 6], [1, -8], [-5, -5]], 'square': 33.0, 'perimeter': 32.93975014422719, 'colour': 'синий'}
-{'name': 'rectangle', 'coordinates': [[-7, -7], [9, -5]], 'square': 32, 'perimeter': 32, 'colour': 'желтый'}
-{'name': 'triangle', 'coordinates': [[8, -10], [6, -6], [-10, -5]], 'square': 31.0, 'perimeter': 39.184897189150384, 'colour': 'голубой'}
-{'name': 'rectangle', 'coordinates': [[-3, 5], [7, 2]], 'square': 30, 'perimeter': 30, 'colour': 'красный'}
-{'name': 'circle', 'coordinates': [[6, 3], 3], 'square': 28.274333882308138, 'perimeter': 18.84955592153876, 'colour': 'синий'}
-{'name': 'circle', 'coordinates': [[-10, -5], 3], 'square': 28.274333882308138, 'perimeter': 18.84955592153876, 'colour': 'зеленый'}
-{'name': 'circle', 'coordinates': [[4, -10], 3], 'square': 28.274333882308138, 'perimeter': 18.84955592153876, 'colour': 'желтый'}
-{'name': 'circle', 'coordinates': [[-7, 5], 3], 'square': 28.274333882308138, 'perimeter': 18.84955592153876, 'colour': 'желтый'}
-{'name': 'circle', 'coordinates': [[-10, 3], 3], 'square': 28.274333882308138, 'perimeter': 18.84955592153876, 'colour': 'зеленый'}
-{'name': 'circle', 'coordinates': [[3, 7], 3], 'square': 28.274333882308138, 'perimeter': 18.84955592153876, 'colour': 'фиолетовый'}
-{'name': 'circle', 'coordinates': [[8, 2], 3], 'square': 28.274333882308138, 'perimeter': 18.84955592153876, 'colour': 'оранжевый'}
-{'name': 'circle', 'coordinates': [[-5, -1], 3], 'square': 28.274333882308138, 'perimeter': 18.84955592153876, 'colour': 'оранжевый'}
-{'name': 'circle', 'coordinates': [[-1, 4], 3], 'square': 28.274333882308138, 'perimeter': 18.84955592153876, 'colour': 'желтый'}
-{'name': 'circle', 'coordinates': [[4, -5], 3], 'square': 28.274333882308138, 'perimeter': 18.84955592153876, 'colour': 'красный'}
-{'name': 'triangle', 'coordinates': [[-6, 0], [-10, 7], [-2, 7]], 'square': 28.0, 'perimeter': 24.1245154965971, 'colour': 'синий'}
-{'name': 'rectangle', 'coordinates': [[6, 5], [1, 0]], 'square': 25, 'perimeter': 25, 'colour': 'оранжевый'}
-{'name': 'triangle', 'coordinates': [[-6, 3], [-6, -7], [-1, 6]], 'square': 25.0, 'perimeter': 29.759340172029418, 'colour': 'фиолетовый'}
-{'name': 'triangle', 'coordinates': [[-1, -2], [4, 4], [3, -7]], 'square': 24.5, 'perimeter': 25.258734930526764, 'colour': 'желтый'}
-{'name': 'triangle', 'coordinates': [[-8, 8], [-3, 6], [-5, -3]], 'square': 24.5, 'perimeter': 26.006463515418773, 'colour': 'фиолетовый'}
-{'name': 'triangle', 'coordinates': [[-6, -3], [5, 3], [6, 8]], 'square': 24.5, 'perimeter': 33.90780419583416, 'colour': 'желтый'}
-{'name': 'triangle', 'coordinates': [[-5, -9], [-2, 5], [-8, -8]], 'square': 22.5, 'perimeter': 31.797919786721085, 'colour': 'голубой'}
-{'name': 'triangle', 'coordinates': [[-4, -7], [3, -5], [6, 2]], 'square': 21.5, 'perimeter': 28.349507042218136, 'colour': 'зеленый'}
-{'name': 'triangle', 'coordinates': [[-10, 2], [6, 9], [5, 6]], 'square': 20.5, 'perimeter': 36.15070155300138, 'colour': 'голубой'}
-{'name': 'rectangle', 'coordinates': [[2, -5], [7, -9]], 'square': 20, 'perimeter': 20, 'colour': 'зеленый'}
-{'name': 'triangle', 'coordinates': [[3, 6], [-10, -9], [-5, -6]], 'square': 18.0, 'perimeter': 40.102590237980465, 'colour': 'зеленый'}
-{'name': 'triangle', 'coordinates': [[-3, 3], [-3, -9], [0, -4]], 'square': 18.0, 'perimeter': 25.446725000709208, 'colour': 'голубой'}
-{'name': 'triangle', 'coordinates': [[5, 7], [2, 9], [6, -5]], 'square': 17.0, 'perimeter': 30.20736563281732, 'colour': 'желтый'}
-{'name': 'triangle', 'coordinates': [[-5, -5], [-9, -4], [-4, 3]], 'square': 16.5, 'perimeter': 20.787688640958837, 'colour': 'голубой'}
-{'name': 'triangle', 'coordinates': [[5, 3], [-5, -4], [2, 4]], 'square': 15.5, 'perimeter': 25.99897908863673, 'colour': 'желтый'}
-{'name': 'triangle', 'coordinates': [[-9, 9], [3, -9], [-4, -1]], 'square': 15.0, 'perimeter': 43.44379335301754, 'colour': 'голубой'}
-{'name': 'triangle', 'coordinates': [[-3, -6], [2, -10], [-2, -1]], 'square': 14.5, 'perimeter': 21.351001552821735, 'colour': 'синий'}
-{'name': 'circle', 'coordinates': [[5, 7], 2], 'square': 12.566370614359172, 'perimeter': 12.566370614359172, 'colour': 'фиолетовый'}
-{'name': 'circle', 'coordinates': [[-10, 3], 2], 'square': 12.566370614359172, 'perimeter': 12.566370614359172, 'colour': 'фиолетовый'}
-{'name': 'circle', 'coordinates': [[7, 1], 2], 'square': 12.566370614359172, 'perimeter': 12.566370614359172, 'colour': 'синий'}
-{'name': 'circle', 'coordinates': [[3, 4], 2], 'square': 12.566370614359172, 'perimeter': 12.566370614359172, 'colour': 'голубой'}
-{'name': 'circle', 'coordinates': [[8, 1], 2], 'square': 12.566370614359172, 'perimeter': 12.566370614359172, 'colour': 'синий'}
-{'name': 'rectangle', 'coordinates': [[6, 2], [7, -10]], 'square': 12, 'perimeter': 12, 'colour': 'синий'}
-{'name': 'triangle', 'coordinates': [[-2, -8], [3, -2], [7, -2]], 'square': 12.0, 'perimeter': 22.626903502298624, 'colour': 'оранжевый'}
-{'name': 'triangle', 'coordinates': [[-10, -2], [1, -2], [-1, -4]], 'square': 11.0, 'perimeter': 23.047971582039075, 'colour': 'фиолетовый'}
-{'name': 'rectangle', 'coordinates': [[-8, 4], [-7, -6]], 'square': 10, 'perimeter': 10, 'colour': 'оранжевый'}
-{'name': 'triangle', 'coordinates': [[-10, 3], [9, 3], [-7, 4]], 'square': 9.5, 'perimeter': 38.19349720204978, 'colour': 'желтый'}
-{'name': 'rectangle', 'coordinates': [[5, 4], [-4, 3]], 'square': 9, 'perimeter': 9, 'colour': 'синий'}
-{'name': 'rectangle', 'coordinates': [[5, 1], [3, 5]], 'square': 8, 'perimeter': 8, 'colour': 'желтый'}
-{'name': 'rectangle', 'coordinates': [[-5, -1], [-7, 3]], 'square': 8, 'perimeter': 8, 'colour': 'оранжевый'}
-{'name': 'triangle', 'coordinates': [[-4, 4], [1, -9], [-4, 7]], 'square': 7.5, 'perimeter': 33.69144289142433, 'colour': 'красный'}
-{'name': 'triangle', 'coordinates': [[-8, 1], [8, -4], [2, -3]], 'square': 7.0, 'perimeter': 33.61614675880744, 'colour': 'голубой'}
-{'name': 'rectangle', 'coordinates': [[3, -3], [2, 4]], 'square': 7, 'perimeter': 7, 'colour': 'желтый'}
-{'name': 'triangle', 'coordinates': [[0, -7], [-10, -7], [-3, -6]], 'square': 5.0, 'perimeter': 20.233345472033854, 'colour': 'оранжевый'}
-{'name': 'rectangle', 'coordinates': [[0, -5], [-1, 0]], 'square': 5, 'perimeter': 5, 'colour': 'зеленый'}
-{'name': 'triangle', 'coordinates': [[-1, 1], [0, 3], [5, 3]], 'square': 5.0, 'perimeter': 13.56062329783655, 'colour': 'оранжевый'}
-{'name': 'rectangle', 'coordinates': [[-1, 7], [-5, 6]], 'square': 4, 'perimeter': 4, 'colour': 'синий'}
-{'name': 'rectangle', 'coordinates': [[-2, -1], [-6, -2]], 'square': 4, 'perimeter': 4, 'colour': 'желтый'}
-{'name': 'triangle', 'coordinates': [[1, -3], [-6, 3], [1, -2]], 'square': 3.5, 'perimeter': 18.821869724335514, 'colour': 'голубой'}
-{'name': 'circle', 'coordinates': [[-4, 2], 1], 'square': 3.141592653589793, 'perimeter': 6.283185307179586, 'colour': 'зеленый'}
-{'name': 'circle', 'coordinates': [[5, 2], 1], 'square': 3.141592653589793, 'perimeter': 6.283185307179586, 'colour': 'желтый'}
-{'name': 'circle', 'coordinates': [[-3, 3], 1], 'square': 3.141592653589793, 'perimeter': 6.283185307179586, 'colour': 'красный'}
-{'name': 'circle', 'coordinates': [[2, -7], 1], 'square': 3.141592653589793, 'perimeter': 6.283185307179586, 'colour': 'зеленый'}
-{'name': 'circle', 'coordinates': [[-5, -7], 1], 'square': 3.141592653589793, 'perimeter': 6.283185307179586, 'colour': 'синий'}
-{'name': 'circle', 'coordinates': [[-9, 7], 1], 'square': 3.141592653589793, 'perimeter': 6.283185307179586, 'colour': 'оранжевый'}
-{'name': 'triangle', 'coordinates': [[8, -8], [9, 2], [9, -4]], 'square': 3.0, 'perimeter': 20.17298124673855, 'colour': 'красный'}
-{'name': 'triangle', 'coordinates': [[8, -8], [-9, -2], [6, -7]], 'square': 2.5, 'perimeter': 36.07521265566163, 'colour': 'зеленый'}
-{'name': 'triangle', 'coordinates': [[1, -4], [-6, -7], [2, -3]], 'square': 2.0, 'perimeter': 17.974258578236164, 'colour': 'фиолетовый'}
-{'name': 'triangle', 'coordinates': [[-4, -10], [-4, -9], [-8, -6]], 'square': 2.0, 'perimeter': 11.65685424949238, 'colour': 'оранжевый'}
-{'name': 'triangle', 'coordinates': [[-1, -4], [0, -4], [-9, 0]], 'square': 2.0, 'perimeter': 19.793129711795263, 'colour': 'красный'}
-{'name': 'triangle', 'coordinates': [[-7, -9], [-4, 3], [-7, -10]], 'square': 1.5, 'perimeter': 26.710980940979315, 'colour': 'зеленый'}
-{'name': 'rectangle', 'coordinates': [[-4, 9], [-4, -5]], 'square': 0, 'perimeter': 0, 'colour': 'голубой'}
+{'name': 'rectangle', 'type': 1, 'coordinates': [[-9, -8], [4, 8]], 'square': 208, 'perimeter': 208, 'colour': 'зеленый'}
+{'name': 'rectangle', 'type': 1, 'coordinates': [[-6, 3], [9, -10]], 'square': 195, 'perimeter': 195, 'colour': 'голубой'}
+{'name': 'rectangle', 'type': 1, 'coordinates': [[-1, 5], [9, -9]], 'square': 140, 'perimeter': 140, 'colour': 'синий'}
+{'name': 'rectangle', 'type': 1, 'coordinates': [[-5, -7], [5, 7]], 'square': 140, 'perimeter': 140, 'colour': 'фиолетовый'}
+{'name': 'rectangle', 'type': 1, 'coordinates': [[3, 5], [-8, -7]], 'square': 132, 'perimeter': 132, 'colour': 'оранжевый'}
+{'name': 'rectangle', 'type': 1, 'coordinates': [[6, 5], [-3, -9]], 'square': 126, 'perimeter': 126, 'colour': 'голубой'}
+{'name': 'rectangle', 'type': 1, 'coordinates': [[1, 6], [-10, -5]], 'square': 121, 'perimeter': 121, 'colour': 'фиолетовый'}
+{'name': 'triangle', 'type': 2, 'coordinates': [[8, 9], [-10, 7], [-4, -5]], 'square': 114.0, 'perimeter': 49.966, 'colour': 'желтый'}
+{'name': 'rectangle', 'type': 1, 'coordinates': [[3, 1], [-8, -9]], 'square': 110, 'perimeter': 110, 'colour': 'красный'}
+{'name': 'triangle', 'type': 2, 'coordinates': [[9, -4], [-6, -9], [-2, 6]], 'square': 102.5, 'perimeter': 46.202, 'colour': 'синий'}
+{'name': 'rectangle', 'type': 1, 'coordinates': [[7, -4], [-3, 6]], 'square': 100, 'perimeter': 100, 'colour': 'красный'}
+{'name': 'triangle', 'type': 2, 'coordinates': [[-10, 9], [7, -3], [5, 9]], 'square': 90.0, 'perimeter': 47.974, 'colour': 'синий'}
+{'name': 'triangle', 'type': 2, 'coordinates': [[-3, 7], [-2, -9], [9, -6]], 'square': 89.5, 'perimeter': 45.125, 'colour': 'фиолетовый'}
+{'name': 'triangle', 'type': 2, 'coordinates': [[-6, -10], [6, -6], [-3, 5]], 'square': 84.0, 'perimeter': 42.159, 'colour': 'красный'}
+{'name': 'triangle', 'type': 2, 'coordinates': [[-5, 4], [4, -10], [-8, -10]], 'square': 84.0, 'perimeter': 42.961, 'colour': 'фиолетовый'}
+{'name': 'rectangle', 'type': 1, 'coordinates': [[-6, -4], [2, 6]], 'square': 80, 'perimeter': 80, 'colour': 'зеленый'}
+{'name': 'circle', 'type': 0, 'coordinates': [[-7, 8], 5], 'square': 78.54, 'perimeter': 31.416, 'colour': 'зеленый'}
+{'name': 'circle', 'type': 0, 'coordinates': [[4, 4], 5], 'square': 78.54, 'perimeter': 31.416, 'colour': 'голубой'}
+{'name': 'circle', 'type': 0, 'coordinates': [[4, -8], 5], 'square': 78.54, 'perimeter': 31.416, 'colour': 'желтый'}
+{'name': 'rectangle', 'type': 1, 'coordinates': [[1, 5], [8, -6]], 'square': 77, 'perimeter': 77, 'colour': 'зеленый'}
+{'name': 'triangle', 'type': 2, 'coordinates': [[4, -1], [-10, -9], [7, -10]], 'square': 75.0, 'perimeter': 42.641, 'colour': 'желтый'}
+{'name': 'triangle', 'type': 2, 'coordinates': [[3, -5], [2, 7], [-10, 8]], 'square': 71.5, 'perimeter': 42.468, 'colour': 'оранжевый'}
+{'name': 'triangle', 'type': 2, 'coordinates': [[2, 6], [9, -10], [-5, 6]], 'square': 56.0, 'perimeter': 45.725, 'colour': 'синий'}
+{'name': 'rectangle', 'type': 1, 'coordinates': [[-3, 1], [8, -4]], 'square': 55, 'perimeter': 55, 'colour': 'голубой'}
+{'name': 'triangle', 'type': 2, 'coordinates': [[-5, 1], [-6, 9], [8, 6]], 'square': 54.5, 'perimeter': 36.308, 'colour': 'оранжевый'}
+{'name': 'circle', 'type': 0, 'coordinates': [[0, -5], 4], 'square': 50.265, 'perimeter': 25.133, 'colour': 'желтый'}
+{'name': 'circle', 'type': 0, 'coordinates': [[5, 7], 4], 'square': 50.265, 'perimeter': 25.133, 'colour': 'красный'}
+{'name': 'circle', 'type': 0, 'coordinates': [[-10, 5], 4], 'square': 50.265, 'perimeter': 25.133, 'colour': 'фиолетовый'}
+{'name': 'circle', 'type': 0, 'coordinates': [[5, 0], 4], 'square': 50.265, 'perimeter': 25.133, 'colour': 'зеленый'}
+{'name': 'circle', 'type': 0, 'coordinates': [[8, -10], 4], 'square': 50.265, 'perimeter': 25.133, 'colour': 'желтый'}
+{'name': 'circle', 'type': 0, 'coordinates': [[0, -7], 4], 'square': 50.265, 'perimeter': 25.133, 'colour': 'оранжевый'}
+{'name': 'circle', 'type': 0, 'coordinates': [[-10, 5], 4], 'square': 50.265, 'perimeter': 25.133, 'colour': 'красный'}
+{'name': 'triangle', 'type': 2, 'coordinates': [[-1, -6], [4, -3], [-9, 9]], 'square': 49.5, 'perimeter': 40.523, 'colour': 'оранжевый'}
+{'name': 'rectangle', 'type': 1, 'coordinates': [[1, 5], [8, -2]], 'square': 49, 'perimeter': 49, 'colour': 'зеленый'}
+{'name': 'triangle', 'type': 2, 'coordinates': [[7, -10], [0, 8], [-5, 7]], 'square': 48.5, 'perimeter': 45.221, 'colour': 'синий'}
+{'name': 'rectangle', 'type': 1, 'coordinates': [[9, 2], [1, 8]], 'square': 48, 'perimeter': 48, 'colour': 'зеленый'}
+{'name': 'triangle', 'type': 2, 'coordinates': [[5, -10], [9, -8], [-5, 8]], 'square': 46.0, 'perimeter': 46.324, 'colour': 'оранжевый'}
+{'name': 'triangle', 'type': 2, 'coordinates': [[-7, 9], [-4, 2], [7, 7]], 'square': 46.0, 'perimeter': 33.841, 'colour': 'фиолетовый'}
+{'name': 'triangle', 'type': 2, 'coordinates': [[-1, -8], [9, 2], [0, 2]], 'square': 45.0, 'perimeter': 33.192, 'colour': 'красный'}
+{'name': 'triangle', 'type': 2, 'coordinates': [[2, -5], [-4, 2], [7, 4]], 'square': 44.5, 'perimeter': 30.696, 'colour': 'оранжевый'}
+{'name': 'triangle', 'type': 2, 'coordinates': [[2, -6], [-9, -2], [-8, 5]], 'square': 40.5, 'perimeter': 33.642, 'colour': 'оранжевый'}
+{'name': 'triangle', 'type': 2, 'coordinates': [[-7, 9], [-2, -1], [-10, -1]], 'square': 40.0, 'perimeter': 29.621, 'colour': 'желтый'}
+{'name': 'rectangle', 'type': 1, 'coordinates': [[-10, 6], [9, 8]], 'square': 38, 'perimeter': 38, 'colour': 'голубой'}
+{'name': 'rectangle', 'type': 1, 'coordinates': [[-5, 8], [-1, -1]], 'square': 36, 'perimeter': 36, 'colour': 'зеленый'}
+{'name': 'rectangle', 'type': 1, 'coordinates': [[3, -5], [0, 7]], 'square': 36, 'perimeter': 36, 'colour': 'желтый'}
+{'name': 'rectangle', 'type': 1, 'coordinates': [[-1, 9], [1, -7]], 'square': 32, 'perimeter': 32, 'colour': 'голубой'}
+{'name': 'triangle', 'type': 2, 'coordinates': [[6, -10], [-5, -8], [-6, -2]], 'square': 32.0, 'perimeter': 31.685, 'colour': 'желтый'}
+{'name': 'triangle', 'type': 2, 'coordinates': [[6, 5], [-7, 1], [5, 0]], 'square': 30.5, 'perimeter': 30.742, 'colour': 'синий'}
+{'name': 'triangle', 'type': 2, 'coordinates': [[-8, -7], [-5, 4], [-3, -9]], 'square': 30.5, 'perimeter': 29.94, 'colour': 'фиолетовый'}
+{'name': 'circle', 'type': 0, 'coordinates': [[-10, 3], 3], 'square': 28.274, 'perimeter': 18.85, 'colour': 'синий'}
+{'name': 'circle', 'type': 0, 'coordinates': [[-6, -2], 3], 'square': 28.274, 'perimeter': 18.85, 'colour': 'красный'}
+{'name': 'circle', 'type': 0, 'coordinates': [[6, -1], 3], 'square': 28.274, 'perimeter': 18.85, 'colour': 'красный'}
+{'name': 'circle', 'type': 0, 'coordinates': [[2, -4], 3], 'square': 28.274, 'perimeter': 18.85, 'colour': 'желтый'}
+{'name': 'circle', 'type': 0, 'coordinates': [[5, -7], 3], 'square': 28.274, 'perimeter': 18.85, 'colour': 'синий'}
+{'name': 'circle', 'type': 0, 'coordinates': [[8, 1], 3], 'square': 28.274, 'perimeter': 18.85, 'colour': 'желтый'}
+{'name': 'circle', 'type': 0, 'coordinates': [[3, 3], 3], 'square': 28.274, 'perimeter': 18.85, 'colour': 'красный'}
+{'name': 'circle', 'type': 0, 'coordinates': [[-8, -9], 3], 'square': 28.274, 'perimeter': 18.85, 'colour': 'голубой'}
+{'name': 'circle', 'type': 0, 'coordinates': [[0, -9], 3], 'square': 28.274, 'perimeter': 18.85, 'colour': 'желтый'}
+{'name': 'triangle', 'type': 2, 'coordinates': [[2, -1], [1, 6], [9, 6]], 'square': 28.0, 'perimeter': 24.971, 'colour': 'желтый'}
+{'name': 'rectangle', 'type': 1, 'coordinates': [[5, -9], [2, 0]], 'square': 27, 'perimeter': 27, 'colour': 'голубой'}
+{'name': 'rectangle', 'type': 1, 'coordinates': [[0, -6], [8, -3]], 'square': 24, 'perimeter': 24, 'colour': 'голубой'}
+{'name': 'rectangle', 'type': 1, 'coordinates': [[7, 2], [1, 6]], 'square': 24, 'perimeter': 24, 'colour': 'красный'}
+{'name': 'triangle', 'type': 2, 'coordinates': [[-1, 0], [7, -9], [7, -4]], 'square': 20.0, 'perimeter': 25.986, 'colour': 'фиолетовый'}
+{'name': 'triangle', 'type': 2, 'coordinates': [[-1, 5], [-2, -5], [-5, 2]], 'square': 18.5, 'perimeter': 22.666, 'colour': 'голубой'}
+{'name': 'rectangle', 'type': 1, 'coordinates': [[-10, 6], [5, 5]], 'square': 15, 'perimeter': 15, 'colour': 'фиолетовый'}
+{'name': 'rectangle', 'type': 1, 'coordinates': [[2, 0], [-1, 5]], 'square': 15, 'perimeter': 15, 'colour': 'фиолетовый'}
+{'name': 'circle', 'type': 0, 'coordinates': [[-6, -5], 2], 'square': 12.566, 'perimeter': 12.566, 'colour': 'голубой'}
+{'name': 'circle', 'type': 0, 'coordinates': [[1, -6], 2], 'square': 12.566, 'perimeter': 12.566, 'colour': 'фиолетовый'}
+{'name': 'circle', 'type': 0, 'coordinates': [[8, 8], 2], 'square': 12.566, 'perimeter': 12.566, 'colour': 'фиолетовый'}
+{'name': 'circle', 'type': 0, 'coordinates': [[3, -8], 2], 'square': 12.566, 'perimeter': 12.566, 'colour': 'оранжевый'}
+{'name': 'circle', 'type': 0, 'coordinates': [[2, 1], 2], 'square': 12.566, 'perimeter': 12.566, 'colour': 'синий'}
+{'name': 'circle', 'type': 0, 'coordinates': [[6, -10], 2], 'square': 12.566, 'perimeter': 12.566, 'colour': 'оранжевый'}
+{'name': 'rectangle', 'type': 1, 'coordinates': [[-6, -6], [-2, -9]], 'square': 12, 'perimeter': 12, 'colour': 'желтый'}
+{'name': 'rectangle', 'type': 1, 'coordinates': [[5, -10], [7, -4]], 'square': 12, 'perimeter': 12, 'colour': 'желтый'}
+{'name': 'triangle', 'type': 2, 'coordinates': [[4, -10], [-4, -1], [1, -4]], 'square': 10.5, 'perimeter': 24.581, 'colour': 'фиолетовый'}
+{'name': 'rectangle', 'type': 1, 'coordinates': [[2, -2], [4, -7]], 'square': 10, 'perimeter': 10, 'colour': 'оранжевый'}
+{'name': 'triangle', 'type': 2, 'coordinates': [[-7, -10], [7, -1], [3, -5]], 'square': 10.0, 'perimeter': 33.481, 'colour': 'желтый'}
+{'name': 'rectangle', 'type': 1, 'coordinates': [[-8, -4], [-3, -6]], 'square': 10, 'perimeter': 10, 'colour': 'синий'}
+{'name': 'triangle', 'type': 2, 'coordinates': [[3, 6], [-7, 7], [-5, 5]], 'square': 9.0, 'perimeter': 20.941, 'colour': 'синий'}
+{'name': 'triangle', 'type': 2, 'coordinates': [[2, -5], [-7, -5], [7, -3]], 'square': 9.0, 'perimeter': 28.527, 'colour': 'красный'}
+{'name': 'triangle', 'type': 2, 'coordinates': [[4, -1], [-7, 5], [7, -1]], 'square': 9.0, 'perimeter': 30.762, 'colour': 'оранжевый'}
+{'name': 'rectangle', 'type': 1, 'coordinates': [[1, -6], [5, -4]], 'square': 8, 'perimeter': 8, 'colour': 'зеленый'}
+{'name': 'triangle', 'type': 2, 'coordinates': [[1, 2], [-1, 3], [6, 6]], 'square': 6.5, 'perimeter': 16.255, 'colour': 'голубой'}
+{'name': 'triangle', 'type': 2, 'coordinates': [[-2, -4], [-1, -9], [-2, 6]], 'square': 5.0, 'perimeter': 30.132, 'colour': 'зеленый'}
+{'name': 'triangle', 'type': 2, 'coordinates': [[-9, -10], [5, -7], [-3, -8]], 'square': 5.0, 'perimeter': 28.705, 'colour': 'зеленый'}
+{'name': 'rectangle', 'type': 1, 'coordinates': [[-6, -9], [-5, -5]], 'square': 4, 'perimeter': 4, 'colour': 'зеленый'}
+{'name': 'circle', 'type': 0, 'coordinates': [[-10, -2], 1], 'square': 3.142, 'perimeter': 6.283, 'colour': 'зеленый'}
+{'name': 'circle', 'type': 0, 'coordinates': [[0, 6], 1], 'square': 3.142, 'perimeter': 6.283, 'colour': 'зеленый'}
+{'name': 'circle', 'type': 0, 'coordinates': [[-3, -5], 1], 'square': 3.142, 'perimeter': 6.283, 'colour': 'желтый'}
+{'name': 'circle', 'type': 0, 'coordinates': [[7, 0], 1], 'square': 3.142, 'perimeter': 6.283, 'colour': 'синий'}
+{'name': 'rectangle', 'type': 1, 'coordinates': [[8, -3], [6, -4]], 'square': 2, 'perimeter': 2, 'colour': 'зеленый'}
+{'name': 'triangle', 'type': 2, 'coordinates': [[5, 8], [-10, 0], [-3, 4]], 'square': 2.0, 'perimeter': 34.007, 'colour': 'красный'}
+{'name': 'triangle', 'type': 2, 'coordinates': [[7, 4], [1, -4], [9, 6]], 'square': 2.0, 'perimeter': 25.635, 'colour': 'синий'}
+{'name': 'rectangle', 'type': 1, 'coordinates': [[-7, 4], [-9, 3]], 'square': 2, 'perimeter': 2, 'colour': 'зеленый'}
+{'name': 'rectangle', 'type': 1, 'coordinates': [[-1, -4], [0, -3]], 'square': 1, 'perimeter': 1, 'colour': 'оранжевый'}
+{'name': 'rectangle', 'type': 1, 'coordinates': [[7, 3], [7, 3]], 'square': 0, 'perimeter': 0, 'colour': 'желтый'}
+{'name': 'rectangle', 'type': 1, 'coordinates': [[-10, -7], [-10, -4]], 'square': 0, 'perimeter': 0, 'colour': 'фиолетовый'}
+{'name': 'rectangle', 'type': 1, 'coordinates': [[-10, -5], [-1, -5]], 'square': 0, 'perimeter': 0, 'colour': 'зеленый'}
+{'name': 'rectangle', 'type': 1, 'coordinates': [[-8, 6], [-8, -7]], 'square': 0, 'perimeter': 0, 'colour': 'зеленый'}
+{'name': 'triangle', 'type': 2, 'coordinates': [[-9, -6], [-7, -6], [-5, -6]], 'square': 0.0, 'perimeter': 8.0, 'colour': 'зеленый'}
 Количество фигур: 100 

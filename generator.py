@@ -15,7 +15,7 @@ def Circle(fl):
     fl[1] = radium
     square_circle = pi*fl[1]**2
     perimeter_circle = 2*pi*fl[1]
-    fl_final = [fl, square_circle, perimeter_circle]
+    fl_final = [fl, round(square_circle, 3), round(perimeter_circle, 3)]
     return fl_final
 
 def Rectangle(fl):
@@ -26,7 +26,7 @@ def Rectangle(fl):
         fl[i][1] = y
     square_rectangle = abs(fl[0][0]-fl[1][0]) * abs(fl[0][1]-fl[1][1])
     perimeter_rectangle = abs(fl[0][0] - fl[1][0]) * abs(fl[0][1] - fl[1][1])
-    fl_final = [fl, square_rectangle, perimeter_rectangle]
+    fl_final = [fl, round(square_rectangle, 3), round(perimeter_rectangle, 3)]
     return fl_final
 
 def Triangle(fl):
@@ -40,5 +40,5 @@ def Triangle(fl):
     perimeter_triangle = (hypot(fl[1][0] - fl[0][0], fl[1][1] - fl[0][1]) +
                          hypot(fl[2][0] - fl[1][0], fl[2][1] - fl[1][1]) +
                          hypot(fl[0][0] - fl[2][0], fl[0][1] - fl[2][1]))
-    fl_final = [fl, square_triangle, perimeter_triangle]
+    fl_final = [fl, round(square_triangle, 3), round(perimeter_triangle, 3)]
     return fl_final
